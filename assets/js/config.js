@@ -98,12 +98,12 @@ window.UNIMIND = {
   // "Your apps" > Web app > copy the values from firebaseConfig here. See website/FIREBASE-SETUP.md.
   // While apiKey is empty, the Log in page says accounts are coming soon.
   firebase: {
-    apiKey: '',
-    authDomain: '',
-    projectId: '',
-    appId: '',
-    storageBucket: '',
-    messagingSenderId: '',
+    apiKey: 'AIzaSyCcLaQ4otXUN6FzdLqlCZ3wE428JL-YSuM',
+    authDomain: 'unimind-app.firebaseapp.com',
+    projectId: 'unimind-app',
+    appId: '1:334309657057:web:9123bed6745ccd8077aaa0',
+    storageBucket: 'unimind-app.firebasestorage.app',
+    messagingSenderId: '334309657057',
   },
   firebaseSdk: '13.5.1',
 
