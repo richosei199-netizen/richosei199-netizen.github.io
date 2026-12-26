@@ -113,7 +113,7 @@ window.UNIMIND = {
   downloads: {
     windows: { file: 'https://github.com/richosei199-netizen/richosei199-netizen.github.io/releases/download/v1.0.0/UbotBlocks-Setup-1.0.0.exe', version: '1.0.0', size: '127 MB' },
     android: { file: 'https://github.com/richosei199-netizen/richosei199-netizen.github.io/releases/download/v1.0.0/UbotMobile-1.0.0.apk', version: '1.0.0', size: '46 MB' },
-    book: { file: 'downloads/Ubot-Blocks-Student-Book.pdf', pages: 98, size: '16 MB' },
+    book: { file: 'downloads/Ubot-Blocks-Student-Book.pdf', pages: 99, size: '16 MB' },
   },
   // Paste the Google Play link here once Ubot Mobile is published, e.g.
   // 'https://play.google.com/store/apps/details?id=com.unimindrobotics.ubot'
