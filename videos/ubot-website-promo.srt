@@ -1,0 +1,63 @@
+1
+00:00:00,500 --> 00:00:04,480
+Meet Ubot, the coding robot from UniMind Robotics!
+
+2
+00:00:04,630 --> 00:00:07,920
+And now, Ubot has a brand new website.
+
+3
+00:00:08,270 --> 00:00:11,330
+It is your one place to learn robotics.
+
+4
+00:00:11,480 --> 00:00:15,560
+Build the robot, code it, and watch it come to life.
+
+5
+00:00:15,910 --> 00:00:20,090
+Start coding right in your web browser, with nothing to install.
+
+6
+00:00:20,240 --> 00:00:26,010
+Snap colourful blocks together, press Simulate, and watch Ubot pick up the ball in 3D!
+
+7
+00:00:26,410 --> 00:00:31,930
+Ready for more? Switch to Python and write real code, just like the pros.
+
+8
+00:00:32,280 --> 00:00:34,380
+You can also download the free apps.
+
+9
+00:00:34,530 --> 00:00:39,040
+Ubot Blocks for Windows, and Ubot Mobile for Android phones.
+
+10
+00:00:39,390 --> 00:00:47,570
+Learn step by step with nineteen block lessons, twelve Python lessons, a full student book, and video tutorials.
+
+11
+00:00:47,920 --> 00:00:49,460
+Want the real robot?
+
+12
+00:00:49,610 --> 00:00:54,500
+Order the Ubot kit, or classroom packs for your school, straight on WhatsApp.
+
+13
+00:00:54,850 --> 00:00:58,200
+Create a free account to keep your orders in one place.
+
+14
+00:00:58,550 --> 00:01:01,300
+Ubot, by UniMind Robotics.
+
+15
+00:01:01,450 --> 00:01:04,610
+Build it. Code it. Watch Ubot move!
+
+16
+00:01:04,760 --> 00:01:08,190
+Visit our website today. The link is in our bio.

@@ -133,7 +133,7 @@
       apply();
     }));
     search?.addEventListener('input', apply);
-    if (location.hash === '#python') tabs.find((t) => t.dataset.lessonTab === 'python')?.click();
+    if (location.hash === '#python' || location.hash === '#design') tabs.find((t) => t.dataset.lessonTab === location.hash.slice(1))?.click();
     apply();
   }
   setupLessons();
